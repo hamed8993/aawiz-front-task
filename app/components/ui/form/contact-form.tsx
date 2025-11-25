@@ -3,7 +3,7 @@ import React from "react";
 import { Input } from "../input/input";
 import { Button } from "../button/button";
 import { TextArea } from "../input/text-area";
-import { useContactForm } from "./../../../hooks/use-contact-form";
+import { useContactForm } from "../../../hooks/use-contact-form";
 
 export const Form: React.FC = () => {
   const { form, isSubmitting, onSubmit } = useContactForm();

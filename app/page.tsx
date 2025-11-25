@@ -1,5 +1,5 @@
 import { Card } from "./components/ui/card/card";
-import { Form } from "./components/ui/form/form";
+import { Form } from "./components/ui/form/contact-form";
 
 export default function Home() {
   return (
